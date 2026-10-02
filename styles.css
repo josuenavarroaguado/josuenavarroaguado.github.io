@@ -76,6 +76,15 @@ h3 { font-size: 1.25rem; letter-spacing: -.03em; }
 .number-item { background: var(--paper); padding: 1.4rem; min-height: 150px; }
 .number-item strong { display: block; font: 400 2.2rem var(--serif); margin-bottom: .5rem; }
 .number-item p { margin: 0; color: var(--muted); font-size: .9rem; }
+.governance-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); }
+.governance-item { background: var(--paper); padding: 1.4rem; min-height: 190px; }
+.governance-item h3 { font-size: 1.05rem; margin-bottom: .65rem; }
+.governance-item p { margin: 0; color: var(--muted); font-size: .9rem; }
+.progression { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); }
+.progression-item { background: var(--paper); padding: 1.5rem; min-height: 180px; }
+.progression-item strong { display: block; font: 400 2.2rem var(--serif); color: var(--coral); margin-bottom: .8rem; }
+.progression-item h3 { font-size: 1.2rem; margin-bottom: .6rem; }
+.progression-item p { margin: 0; color: var(--muted); font-size: .9rem; }
 details { border-top: 1px solid var(--line); padding: 1.25rem 0; }
 details:last-child { border-bottom: 1px solid var(--line); }
 summary { cursor: pointer; font-weight: 700; padding-right: 2rem; }
@@ -114,6 +123,7 @@ input:focus, select:focus, textarea:focus { outline: 3px solid var(--accent); ou
   h1 { font-size: clamp(3.4rem, 18vw, 5.5rem); }
   .signal { min-height: 280px; }
   .number-grid { grid-template-columns: 1fr; }
+  .governance-grid, .progression { grid-template-columns: 1fr; }
   .role time { text-align: left; }
   .form-grid { grid-template-columns: 1fr; }
   .field.full { grid-column: auto; }

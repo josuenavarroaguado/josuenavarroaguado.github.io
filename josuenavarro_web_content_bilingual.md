@@ -352,7 +352,39 @@ La adopción de IA no debería limitarse a comprar herramientas o añadir un cha
 **Duración orientativa:** assessment inicial de 3–4 semanas; la transformación posterior se define según alcance.  
 **CTA:** Explorar una transformación con IA
 
-## 7.3 Fractional CTO / Strategic Technology Advisor
+## 7.3 AI Governance & Adoption Review
+
+### Escalar el uso de IA sin perder el control
+
+Un assessment ejecutivo para entender cómo utiliza IA realmente la organización, identificar riesgos y oportunidades, y definir prioridades para aumentar la adopción con visibilidad y control.
+
+**Qué analizamos:**
+
+- Governance y ownership
+- Inventario de sistemas, herramientas, modelos y casos de uso
+- Datos, privacidad y propiedad intelectual
+- Seguridad, arquitectura, identidad y permisos
+- Supervisión humana, calidad y límites de automatización
+- Proveedores, modelos y dependencias de terceros
+- Alfabetización en IA y adopción responsable
+- Monitorización, incidentes y operación
+
+**Entregables:**
+
+- AI Inventory
+- AI Governance Score
+- Critical Risk Assessment
+- Top Findings
+- Opportunity Map
+- Quick Wins
+- 90-Day Roadmap
+- Executive Review
+
+**CTA:** Evaluar la adopción de IA
+
+El Review no constituye una certificación jurídica o regulatoria. Cuando sea necesario, determinadas cuestiones deben validarse con los responsables legales o de protección de datos correspondientes.
+
+## 7.4 Fractional CTO / Strategic Technology Advisor
 
 ### Dirección tecnológica senior sin necesidad de incorporar todavía un CTO a tiempo completo
 
@@ -521,7 +553,39 @@ AI adoption should not be limited to buying tools or adding a chatbot. I work wi
 **Typical duration:** initial assessment 3–4 weeks; follow-on transformation is scoped separately.  
 **CTA:** Explore an AI transformation
 
-## 7.3 Fractional CTO / Strategic Technology Advisor
+## 7.3 AI Governance & Adoption Review
+
+### Scale AI adoption without losing control
+
+An executive assessment to understand how the organization is actually using AI, identify risks and opportunities, and define priorities to increase adoption with visibility and control.
+
+**What we assess:**
+
+- Governance and ownership
+- Inventory of systems, tools, models, and use cases
+- Data, privacy, and intellectual property
+- Security, architecture, identity, and permissions
+- Human oversight, quality, and automation boundaries
+- Vendors, models, and third-party dependencies
+- AI literacy and responsible adoption
+- Monitoring, incidents, and operations
+
+**Deliverables:**
+
+- AI Inventory
+- AI Governance Score
+- Critical Risk Assessment
+- Top Findings
+- Opportunity Map
+- Quick Wins
+- 90-Day Roadmap
+- Executive Review
+
+**CTA:** Evaluate AI adoption
+
+The Review is not a legal or regulatory certification. Where needed, specific matters should be validated with the relevant legal or data protection owners.
+
+## 7.4 Fractional CTO / Strategic Technology Advisor
 
 ### Senior technology leadership without the need for a full-time CTO hire
 
