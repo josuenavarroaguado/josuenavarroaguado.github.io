@@ -1,0 +1,19 @@
+/* Blog-only layout, using existing website design tokens. */
+.blog-hero h1 { max-width: 20ch; }
+.blog-heading { max-width: 25ch; }
+.blog-topics { color: var(--muted); font-size: .95rem; }
+.blog-empty { padding: 2rem 0; color: var(--muted); border-top: 1px solid var(--line); }
+.blog-list { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit,minmax(min(100%, 290px),1fr)); }
+.blog-card { border-top: 1px solid var(--line); padding: 1.5rem 0; min-width: 0; }
+.blog-card h3 { font: 400 1.7rem/1.2 var(--serif); letter-spacing: -.025em; max-width: none; }
+.blog-card p { color: var(--muted); }
+.blog-meta { color: var(--muted); font-size: .9rem; }
+.blog-article { max-width: 76ch; margin-inline: auto; overflow-wrap: anywhere; }
+.blog-article h1 { max-width: none; font-size: clamp(2.6rem,6vw,4.8rem); line-height: 1.05; }
+.blog-article h2 { max-width: none; font-size: clamp(1.65rem,3.8vw,2.4rem); line-height: 1.2; margin-top: 2.2rem; }
+.blog-article h3 { margin-top: 1.6rem; }
+.blog-article p, .blog-article li { font-size: 1.08rem; line-height: 1.7; }
+.blog-article img { height: auto; }
+.blog-article pre { overflow: auto; }
+.blog-article .blog-discussion { margin-top: 2rem; padding: 1.25rem; border: 1px solid var(--line); }
+.blog-article a { text-underline-offset: .18em; }

@@ -16,6 +16,7 @@
 - Servicios
 - Cómo trabajo
 - Experiencia
+- Blog
 - Capacidades
 - Sobre mí
 - FAQ
@@ -31,6 +32,7 @@
 - Services
 - How I Work
 - Experience
+- Blog
 - Capabilities
 - About
 - FAQ
@@ -2361,3 +2363,24 @@ Senior technology judgment and direction.
 
 **Differentiation**  
 The ability to connect strategy, architecture, engineering, product, cloud, and AI through a career spanning hands-on development, technical leadership, solution architecture, and CTO responsibility.
+
+
+---
+
+# 44. Blog / Blog
+
+## ES
+
+**Título:** Tecnología y negocio.  
+**Descripción:** Perspectivas prácticas sobre estrategia tecnológica, arquitectura de software, liderazgo de ingeniería y adopción responsable de IA.  
+**Categorías editoriales:** Estrategia tecnológica · Arquitectura · Liderazgo de ingeniería · IA y gobernanza · SaaS.  
+**Índice:** /es/blog/ · **RSS:** /es/blog/rss.xml
+
+## EN
+
+**Title:** Technology & business insights.  
+**Description:** Practical perspectives on technology strategy, software architecture, engineering leadership and responsible AI adoption.  
+**Editorial categories:** Technology strategy · Architecture · Engineering leadership · AI & governance · SaaS.  
+**Index:** /en/blog/ · **RSS:** /en/blog/rss.xml
+
+Article-specific copy lives in the paired published HTML pages under the blog directories. Both languages must preserve the same verified facts, thesis and sources. Link the real LinkedIn discussion only after its publication URL has been verified. Blog archives, RSS, canonical URLs, hreflang and sitemap must be maintained together.
