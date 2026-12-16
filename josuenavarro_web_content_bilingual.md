@@ -2384,3 +2384,5 @@ The ability to connect strategy, architecture, engineering, product, cloud, and 
 **Index:** /en/blog/ · **RSS:** /en/blog/rss.xml
 
 Article-specific copy lives in the paired published HTML pages under the blog directories. Both languages must preserve the same verified facts, thesis and sources. Link the real LinkedIn discussion only after its publication URL has been verified. Blog archives, RSS, canonical URLs, hreflang and sitemap must be maintained together.
+
+<!-- GitHub draft PR write-access verification. -->
