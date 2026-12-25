@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Tecnología y negocio | Josué Navarro</title><link>https://josuenavarro.com/es/blog/</link><description>Estrategia tecnológica, arquitectura, liderazgo de ingeniería e IA.</description><language>es</language><atom:link href="https://josuenavarro.com/es/blog/rss.xml" rel="self" type="application/rss+xml"/>
 <!-- BLOG_ITEMS_START -->
+<item><title>Un agente de IA eficaz no siempre respeta las reglas</title><link>https://josuenavarro.com/es/blog/agentes-ia-finalizacion-conforme/</link><guid isPermaLink="true">https://josuenavarro.com/es/blog/agentes-ia-finalizacion-conforme/</guid><description>Mide de forma independiente la finalización y el cumplimiento de políticas, diseña acciones acotadas, prueba escenarios adversos y verifica los efectos fuera del modelo.</description><pubDate>Fri, 25 Dec 2026 08:30:00 GMT</pubDate><category>Arquitectura e IA</category></item>
 <item><title>El eslabón que falta en la IA empresarial: de la planificación a la ejecución</title><link>https://josuenavarro.com/es/blog/ia-empresarial-planificacion-ejecucion/</link><guid isPermaLink="true">https://josuenavarro.com/es/blog/ia-empresarial-planificacion-ejecucion/</guid><description>Diseñar IA alrededor de decisiones gobernadas, semántica común, ejecución controlada y resultados verificados.</description><pubDate>Wed, 23 Dec 2026 08:30:00 GMT</pubDate><category>Arquitectura e IA</category></item>
 <!-- BLOG_ITEMS_END -->
 </channel></rss>
